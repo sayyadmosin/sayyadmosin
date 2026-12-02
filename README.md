@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="mailto:sayyad_mosin@hotmail.com"><img src="https://img.shields.io/badge/Email-sayyad__mosin%40hotmail.com-blue?style=flat-square&logo=gmail"></a>
-  <a href="https://www.linkedin.com/in/mosin-s-sayyed//"><img src="https://img.shields.io/badge/LinkedIn-Mosin%20Sayyed-blue?style=flat-square&logo=linkedin"></a>
+  <a href="https://www.linkedin.com/in/mosin-s-sayyed/"><img src="https://img.shields.io/badge/LinkedIn-Mosin%20Sayyed-blue?style=flat-square&logo=linkedin"></a>
   <a href="https://wa.me/918600432414"><img src="https://img.shields.io/badge/Call%20%2F%20WhatsApp-%2B91%2086004%2032414-brightgreen?style=flat-square&logo=whatsapp"></a>
 </p>
 
